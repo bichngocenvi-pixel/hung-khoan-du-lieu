@@ -21,6 +21,8 @@ Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sun
 
 - `bctc_vndirect_co_chat_luong_rle.txt` (03/12/2026): cờ chất lượng BCTC (A: CFO 4 quý>0, B: nợ vay/vốn chủ≤1,5, C: lãi>0 & bù lãi vay≥2) của 77 mã (47 mã từng ra khỏi VN30 + 30 mã rổ hiện tại), dạng `ngày_hiệu_lực(yymmdd)+ABC`, 1=đạt 0=trượt x=thiếu; hiệu lực = quý+45 ngày (Q4 +90). Mã `*B/*S/*I` là ngân hàng/CK/bảo hiểm (không lọc). Chạy: `python3 chay_loc_bctc.py <file>` trong cong_cu (cần B2.pkl do chay_ar.py sinh).
 
+- `vndirect_bctc_gia_77ma_2026-12-03.csv.gz` (03/12/2026, chị gửi lại sau khi em tải từ VNDirect qua Chrome): dòng `Q` = BCTC quý 77 mã (lợi nhuận mẹ 23000, lợi nhuận 23003, lợi ích CĐ thiểu số 23500, vốn chủ 14000, CĐ không kiểm soát 14240/15000, vốn góp 14110, CFO 32000; triệu đồng); dòng `P` = giá gốc và giá điều chỉnh cuối tháng (nghìn đồng), FLC đủ từng phiên. Giá gốc từ 01/2013. Dùng cho `cong_cu/nhan_to.py`.
+
 ## Nguồn giá
 
 - 77 mã từng vào VN30: giá điều chỉnh CafeF (gia_dc), khớp lệnh, khối ngoại.
