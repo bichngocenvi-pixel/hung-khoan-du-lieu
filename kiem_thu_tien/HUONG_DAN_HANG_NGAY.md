@@ -2,7 +2,25 @@
 
 Kế hoạch: project claude.ai `phan-tich/2026-12-03-ke-hoach-kiem-thu-tien-6-so.md`. Mục tiêu: ít token nhất. Không giải thích dài với chị; tin nhắn cuối tối đa 6 dòng.
 
-## Các bước (mỗi ngày giao dịch, sau 15:30)
+## CÁCH LẤY DỮ LIỆU TỪ 03/12/2026 (thay bước 1–3; chị không có máy tính, không dùng Chrome)
+
+- Đọc CafeF bằng WebFetch, không dùng shell (shell bị chặn). URL: `https://cafef.vn/du-lieu/Ajax/PageNew/DataHistory/PriceHistory.ashx?Symbol=<MÃ>&StartDate=<mm/dd/yyyy>&EndDate=<mm/dd/yyyy>&PageIndex=1&PageSize=30` (giá) và `.../GDKhoiNgoai.ashx?...` (khối ngoại, trường GTDGRong, đơn vị đồng).
+- LUÔN hỏi theo khoảng (StartDate lùi 2–3 ngày so với ngày cần lấy), không hỏi đúng một ngày: hỏi một ngày hay trả rỗng. Prompt: trả nguyên văn từng trường, không làm tròn, không diễn giải.
+- Lấy rút gọn: hằng ngày chỉ VNINDEX, VN30INDEX và 30 mã rổ VN30 (giá và khối ngoại). Thứ Sáu lấy đủ 106 mã, StartDate từ thứ Hai đầu tuần để bù các ngày thiếu.
+- Chia cho vài tác vụ con (mỗi tác vụ khoảng 15 mã), trả dòng `P|ma|dd/mm/yyyy|mo|cao|thap|dong|kl` và `K` như cũ. Nếu bị giới hạn tốc độ thì gọi tuần tự.
+- Kiểm trước khi nạp: giá đóng so với phiên trước không lệch quá 7%; thấp <= mở, đóng <= cao; tổng khối ngoại 30 mã của phiên trước phải khớp `kho/kn_ro.csv` (nếu lệch thì đọc lại). Mã nào lỗi thì để trống và ghi chú trong Sheet, không đoán số.
+- HVG, PVF, ROS không có giá từ cuối 11/2026 (ngừng giao dịch). ITA đứng giá 2,3, khối lượng 0 thì lấy giá hôm trước.
+- DXY và EEM: thứ Hai đọc Yahoo như bước 3 cũ bằng WebFetch.
+- Lưu ý: 10 mã (DHG IJC MSN OGC PPC QCG SBT STB VNM VSH) trong `kho/gia.csv.gz` có các ngày trước 20/11/2026 tính theo nghìn đồng, sau đó tính theo đồng. Khi lọc từ gia.csv phải nhân 1000 các giá nhỏ hơn 1000.
+
+## SỔ "THỦ CÔNG" (chị yêu cầu 03/12/2026, ngoài 6 sổ kiểm thử)
+
+- Ghi ở tab Lệnh, cột Sổ = "Thủ công". Lệnh chọn tay bằng phân tích (sóng ngành, RS so VN-Index, Elliott, dòng tiền); không dùng làm bằng chứng cho 6 sổ và không lẫn vào tab Tổng kết.
+- Mở 03/12: FRT 150,4 (cắt lỗ 144,5; TP 162,2), IDC 34,8 (cắt lỗ 33,0; TP 38,4), VPL 95,3 (cắt lỗ 91,0; TP 103,9). Mua tại giá ATC 03/12, giá vốn lấy giá mở cửa phiên sau như các sổ khác.
+- Mỗi ngày: so giá thấp và đóng với cắt lỗ và TP của từng lệnh thủ công còn mở. Chạm cắt lỗ (đóng cửa dưới mốc) hoặc TP thì ghi ngày bán, giá bán, lý do (Cắt lỗ / Bán lô 1 tại 2R). Còn mở tới 03/06/2027 thì "Hết kỳ kiểm thử". Mỗi lần thoát, nhắn chị trong tin cuối.
+- Không thêm lệnh thủ công mới nếu chị không yêu cầu.
+
+## Các bước (mỗi ngày giao dịch, sau 15:30). Bước 1–3 dùng cách lấy dữ liệu mới ở trên; Chrome không còn dùng.
 
 0. Kho: `git clone -b kiem-thu-tien https://github.com/bichngocenvi-pixel/hung-khoan-du-lieu` (hoặc `git pull` nếu đã có).
 
