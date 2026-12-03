@@ -1,0 +1,31 @@
+# Gói dữ liệu và công cụ kiểm framework chứng khoán (03/12/2026)
+
+Dùng cho project "Đầu tư chứng khoán". Gói này để đưa vào kho GitHub riêng `chung-khoan-du-lieu`, hoặc gửi lại trong chat mới thay cho mười file lẻ.
+
+## Thư mục
+
+- `du_lieu_goc/`: file gốc chị tải về (Investing, CafeF, cophieu68), giữ nguyên tên.
+- `cong_cu/`: script.
+
+## Chạy lại (khoảng 15 giây)
+
+```
+cd cong_cu
+python3 -I du_lieu.py ../du_lieu_goc/giai_nen ../du_lieu_goc/cafef_vn30_khoplenh_khoingoai.csv.gz ../du_lieu_goc/vn30index_cafef.csv.gz ../du_lieu_goc/cophieu68_hvg_flc_hng.txt.gz B.pkl
+python3 chay_ar.py              # chỉ báo, sự kiện, ngành -> B2.pkl; chạy bản A và R
+python3 kiem_a.py               # Sharpe, Sortino, chuẩn cùng mức rủi ro
+python3 kiem_a_ngau_nhien.py    # 30 lần vào lệnh ngẫu nhiên
+```
+
+Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sung.zip` vào `du_lieu_goc/giai_nen/`.
+
+## Nguồn giá
+
+- 77 mã từng vào VN30: giá điều chỉnh CafeF (gia_dc), khớp lệnh, khối ngoại.
+- ITA, HNG: Investing. HVG: cophieu68 trước 2019. FLC: không có giá dùng được.
+- Mã ngoài VN30 (chỉ để xếp hạng ngành), VN-Index, DXY, EEM: Investing.
+
+## Còn thiếu
+
+- BCTC quý của 47 mã từng bị loại khỏi VN30 (file BCTC hiện chỉ có 30 mã rổ hiện tại).
+- Giá FLC giai đoạn 07/2014 – 01/2017.
