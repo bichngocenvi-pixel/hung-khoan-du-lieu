@@ -75,8 +75,8 @@ def mo_phong(so, dung_t1=False):
 NAV['Xoay ngành'] = mo_phong('Xoay ngành'); NAV['F6-T'] = mo_phong('F6-T', dung_t1=True); NAV['F6-L'] = mo_phong('F6-L')
 v30 = B['chuan']['Chỉ số VN30']; NAV['Chỉ số VN30'] = v30[v30.index >= BD]
 # ---------- ghi kết quả ----------
-nav = pd.DataFrame({k: (s / s[s.index >= BD].iloc[0] if len(s[s.index >= BD]) else s) for k, s in NAV.items()})
-nav = nav[nav.index >= BD]; nav.round(4).to_csv(os.path.join(OUT, 'nav.csv'), date_format='%Y-%m-%d')
+nav = pd.DataFrame({k: s / s[s.index >= BD].iloc[0] for k, s in NAV.items() if len(s) and len(s[pd.DatetimeIndex(s.index) >= BD])})
+nav = nav[pd.DatetimeIndex(nav.index) >= BD] if len(nav) else nav; nav.round(4).to_csv(os.path.join(OUT, 'nav.csv'), date_format='%Y-%m-%d')
 if len(LENH): LENH.to_csv(os.path.join(OUT, 'lenh.csv'), index=False, date_format='%Y-%m-%d')
 DM.to_csv(os.path.join(OUT, 'danh_muc.csv'), index=False, date_format='%Y-%m-%d')
 # tín hiệu SOS hôm nay và lý do loại (sổ A)
