@@ -40,3 +40,8 @@ Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sun
 - `tai_lieu/1. Stan Weinstein's - Secrets For Profiting in Bull and Bear Mark (1).md` (496 KB)
 
 Chuyển để giải phóng dung lượng project (đã dùng 98%). Nội dung giữ nguyên từng byte. Tóm tắt áp dụng cho Việt Nam vẫn nằm trong project.
+
+## Kiểm thử tiến 6 sổ (từ 03/12/2026)
+
+- `kiem_thu_tien/`: kho dữ liệu cập nhật hằng ngày (`kho/`), chương trình (`chay_hang_ngay.py`, `them_du_lieu.py`, `chuan_bi_lay.py`, `lay_du_lieu.js`), kết quả (`ket_qua/`). Quy trình: `kiem_thu_tien/HUONG_DAN_HANG_NGAY.md`.
+- `kho/` tạo ngày 03/12/2026 bằng `tao_kho.py` từ dữ liệu đã làm sạch (giá đến 25/11/2026), sau đó bổ sung bằng `them_du_lieu.py`.
