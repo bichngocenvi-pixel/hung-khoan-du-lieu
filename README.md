@@ -19,7 +19,7 @@ python3 kiem_a_ngau_nhien.py    # 30 lần vào lệnh ngẫu nhiên
 
 Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sung.zip` vào `du_lieu_goc/giai_nen/`.
 
-- `bctc_vndirect_co_chat_luong_rle.txt` (03/12/2026): cờ chất lượng BCTC (A: CFO 4 quý>0, B: nợ vay/vốn chủ≤1,5, C: lãi>0 & bù lãi vay≥2) của 47 mã, dạng `ngày_hiệu_lực(yymmdd)+ABC`, 1=đạt 0=trượt x=thiếu; hiệu lực = quý+45 ngày (Q4 +90). Mã `*B/*S/*I` là ngân hàng/CK/bảo hiểm (không lọc). Chạy: `python3 chay_loc_bctc.py <file>` trong cong_cu (cần B2.pkl do chay_ar.py sinh).
+- `bctc_vndirect_co_chat_luong_rle.txt` (03/12/2026): cờ chất lượng BCTC (A: CFO 4 quý>0, B: nợ vay/vốn chủ≤1,5, C: lãi>0 & bù lãi vay≥2) của 77 mã (47 mã từng ra khỏi VN30 + 30 mã rổ hiện tại), dạng `ngày_hiệu_lực(yymmdd)+ABC`, 1=đạt 0=trượt x=thiếu; hiệu lực = quý+45 ngày (Q4 +90). Mã `*B/*S/*I` là ngân hàng/CK/bảo hiểm (không lọc). Chạy: `python3 chay_loc_bctc.py <file>` trong cong_cu (cần B2.pkl do chay_ar.py sinh).
 
 ## Nguồn giá
 
@@ -29,5 +29,5 @@ Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sun
 
 ## Còn thiếu
 
-- BCTC quý gốc (toàn bộ khoản mục) của 47 mã từng bị loại khỏi VN30: đã tải từ VNDirect (api-finfo, qua Chrome của chị) nhưng chỉ chuyển được cờ chất lượng đã tính; muốn lưu bản gốc cần tải CSV từ trình duyệt.
+- BCTC quý gốc từng khoản mục của 77 mã: đã tải từ VNDirect nhưng chỉ lưu cờ chất lượng đã tính (chị không cần giữ bản gốc).
 - Giá FLC giai đoạn 07/2014 – 01/2017.

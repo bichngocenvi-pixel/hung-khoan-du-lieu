@@ -1,7 +1,7 @@
 import pickle, sys, numpy as np, pandas as pd
 B = pickle.load(open('B2.pkl','rb')); ngay = B['ngay']; T=len(ngay)
 F={}
-for l in open('bctc/co_chat_luong_rle.txt',encoding='utf-8').read().strip().split('\n'):
+for l in open(sys.argv[1],encoding='utf-8').read().strip().split('\n'):
     t,*e=l.split(' '); g=t.split('*')[1] if '*' in t else 'N'; t=t.split('*')[0]
     F[t]=(g,[(pd.Timestamp('20'+x[:2]+'-'+x[2:4]+'-'+x[4:6]),x[6:]) for x in e])
 def co(m,d):
