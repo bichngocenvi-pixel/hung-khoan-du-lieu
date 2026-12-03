@@ -31,3 +31,10 @@ Trước khi chạy, giải nén `Du_lieu_lich_su_2.zip`, `VN30.zip`, `Ma_bo_sun
 
 - BCTC quý gốc từng khoản mục của 77 mã: đã tải từ VNDirect nhưng chỉ lưu cờ chất lượng đã tính (chị không cần giữ bản gốc).
 - Giá FLC giai đoạn 07/2014 – 01/2017.
+
+## Tài liệu tham khảo lớn (chuyển từ project claude.ai ngày 03/12/2026)
+
+- `tai_lieu/Giau-tu-chung-khoan-John-Boik (1).md` (436 KB)
+- `tai_lieu/1. Stan Weinstein's - Secrets For Profiting in Bull and Bear Mark (1).md` (496 KB)
+
+Chuyển để giải phóng dung lượng project (đã dùng 98%). Nội dung giữ nguyên từng byte. Tóm tắt áp dụng cho Việt Nam vẫn nằm trong project.
