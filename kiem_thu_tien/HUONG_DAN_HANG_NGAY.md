@@ -18,7 +18,7 @@ Kế hoạch: project claude.ai `phan-tich/2026-12-03-ke-hoach-kiem-thu-tien-6-s
 - Ghi ở tab Lệnh, cột Sổ = "Thủ công". Lệnh chọn tay bằng phân tích (sóng ngành, RS so VN-Index, Elliott, dòng tiền); không dùng làm bằng chứng cho 6 sổ và không lẫn vào tab Tổng kết.
 - Mở 03/12: FRT 150,4 (cắt lỗ 144,5; TP 162,2), IDC 34,8 (cắt lỗ 33,0; TP 38,4), VPL 95,3 (cắt lỗ 91,0; TP 103,9). Mua tại giá ATC 03/12, giá vốn lấy giá mở cửa phiên sau như các sổ khác.
 - Mỗi ngày: so giá thấp và đóng với cắt lỗ và TP của từng lệnh thủ công còn mở. Chạm cắt lỗ (đóng cửa dưới mốc) hoặc TP thì ghi ngày bán, giá bán, lý do (Cắt lỗ / Bán lô 1 tại 2R). Còn mở tới 03/06/2027 thì "Hết kỳ kiểm thử". Mỗi lần thoát, nhắn chị trong tin cuối.
-- Không thêm lệnh thủ công mới nếu chị không yêu cầu.
+- Từ 04/12/2026 chị yêu cầu: mỗi phiên chạy `python3 loc_thu_cong.py` (bộ lọc: thanh khoản, giá trên MA50 dốc lên, RS 63 phiên > 1), chọn mã đạt có điểm vào và cắt lỗ gọn (R/R từ 1:2, khác ngành các lệnh đang mở nếu được), thêm lệnh Thủ công mới vào tab Lệnh (mua ATC phiên đó, TP1 = 2R, ghi chú lý do). Tối đa 10 lệnh Thủ công đang mở cùng lúc; đủ 10 thì chỉ theo dõi. Mỗi phiên tối đa 3 lệnh mới. Ghi báo cáo ngắn vào project (`phan-tich/<ngày>-so-thu-cong-...md`) khi có lệnh mới. Giá vốn là giá mở cửa phiên sau.
 
 ## Các bước (mỗi ngày giao dịch, sau 15:30). Bước 1–3 dùng cách lấy dữ liệu mới ở trên; Chrome không còn dùng.
 
