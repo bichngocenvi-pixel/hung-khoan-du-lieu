@@ -23,6 +23,27 @@ for ten, kw in SO_DC.items():
     if len(L):
         L = L[L.vao >= BD].copy(); L.insert(0, 'so', ten); LENH.append(L)
 LENH = pd.concat(LENH) if LENH else pd.DataFrame()
+# ---------- sổ bóng (từ 05/12/2026): R+TG+KN thêm luật thoát khi đóng cửa dưới đáy nến SOS ----------
+# Chỉ theo dõi, không vào NAV/lệnh của 6 sổ, không ghi Sheet. Lỗi ở đây không được làm hỏng phần còn lại.
+BONG = {}
+try:
+    kw0 = dict(ro='tat_ca', cau_truc_nen=False, thoat_ut=False, the_gioi='cam', kn='ro5')
+    _, _, Lg = chay(B, tu_ngay=BD, **kw0); eqb, _, Lb = chay(B, tu_ngay=BD, thoat_sos='A', **kw0)
+    eqg, _, _ = chay(B, tu_ngay=BD, **kw0)
+    def _n(e): e = e[e.index >= BD - pd.Timedelta(days=7)]; e = e[e.index >= BD]; return e / e.iloc[0] if len(e) else e
+    nb, ng = _n(eqb), _n(eqg)
+    pd.DataFrame({'R+TG+KN': ng, 'bóng: R+TG+KN + đáy SOS': nb}).round(4).to_csv(os.path.join(OUT, 'bong_nav.csv'), date_format='%Y-%m-%d')
+    Lb = Lb[Lb.vao >= BD] if len(Lb) else Lb; Lg = Lg[Lg.vao >= BD] if len(Lg) else Lg
+    if len(Lb): Lb.to_csv(os.path.join(OUT, 'bong_lenh.csv'), index=False, date_format='%Y-%m-%d')
+    khac = 0
+    if len(Lb) and len(Lg):
+        mg = Lb.merge(Lg, on=['ma', 'vao'], how='outer', suffixes=('_b', '_g'), indicator=True)
+        khac = int(((mg._merge != 'both') | (mg.ra_b != mg.ra_g)).sum())
+    elif len(Lb) != len(Lg): khac = abs(len(Lb) - len(Lg))
+    BONG = dict(nav_bong=round(float(nb.iloc[-1]) * 100 - 100, 2) if len(nb) else None, nav_goc=round(float(ng.iloc[-1]) * 100 - 100, 2) if len(ng) else None,
+                lenh_bong=int(len(Lb)), lenh_goc=int(len(Lg)), lenh_khac_nhau=khac)
+except Exception as e:
+    BONG = dict(loi=str(e)[:120])
 # ---------- sổ danh mục tháng ----------
 C = pd.DataFrame({m: A[m].close for m in B['ALL']})
 NY = pd.DataFrame({m: A[m].niem_yet.fillna(False).astype(bool) for m in B['ALL']})
@@ -98,6 +119,6 @@ tt = dict(ngay=str(t_cuoi.date()), vni=round(float(vni.close.iloc[-1]), 2), ma50
           lenh_mo=[] if not len(LENH) else [f"{r.so} {r.ma} {r.vao.date()}" for r in LENH[LENH.ly_do == 'còn giữ cuối kỳ'].itertuples()] if 'ly_do' in LENH else [],
           lenh_moi_hom_nay=[] if not len(LENH) else [f"{r.so} {r.ma}" for r in LENH[LENH.vao == t_cuoi].itertuples()],
           danh_muc={so: list(DM[(DM.so == so) & (DM.ngay == DM[DM.so == so].ngay.max())].ma) for so in DM.so.unique()} if len(DM) else {},
-          f6t_dang_nam=bool(t1.iloc[-1]))
+          f6t_dang_nam=bool(t1.iloc[-1]), bong=BONG)
 json.dump(tt, open(os.path.join(OUT, 'tom_tat.json'), 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(tt, ensure_ascii=False))

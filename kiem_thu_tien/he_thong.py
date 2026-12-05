@@ -15,7 +15,7 @@ PHI_MUA, PHI_BAN = 0.0015, 0.0020
 MAC_DINH = dict(tang1=True, tang2=True, tang3=True, nhom=True, cam=True, rr=True, nua=True, tran=True,
                 lo=True, thoat='framework', trail='day3', cau_truc_nen=True, hoa_von_2R=True, time_stop=True,
                 mua_mo_cua=False, so_vt=4, ngau_nhien=None, thoat_ut=True, nua_kijun=True,
-                ro='theo_ky', the_gioi=False, kn=None, song_nganh=False, tu_ngay=None)
+                ro='theo_ky', the_gioi=False, kn=None, song_nganh=False, tu_ngay=None, thoat_sos=None)
 CAM = ('pha_vo', 'ut', 'ut_sau_tang', 'khong_cau', 'no_luc', 'cao_trao')
 
 
@@ -174,7 +174,7 @@ class MoPhong:
         eq = self.cash + self.gia_tri(t); slot = eq / c['so_vt'] * (0.5 if o['nua'] else 1.0)
         top = x['h20'][si]; h = top - x['l20'][si]
         self.pos[m] = dict(lots=[], chi=0.0, thu=0.0, ban=[], sh_mua=0.0, gia_mua=0.0, t0=t, si=si, e0=gia, R0=R0, stop=sl,
-                           slot=slot, nua=o['nua'], sos_h=x['high'][si], nen_tren=top, t2=max(top + 1.618 * h, gia + 3 * R0),
+                           slot=slot, nua=o['nua'], sos_h=x['high'][si], sos_l=x['low'][si], nen_tren=top, t2=max(top + 1.618 * h, gia + 3 * R0),
                            b1=False, b2=False, m2=False, m3=False, ts2=False, max_c=gia, thoat=None)
         self.mua(m, t, (0.30 if c['lo'] else 1.0) * slot, gia)
 
@@ -227,6 +227,7 @@ class MoPhong:
         elif c_['cau_truc_nen'] and c < P['nen_tren']: ly = 'cấu trúc: dưới đỉnh nền'
         elif c_['thoat_ut'] and x['cao_trao'][t]: ly = 'cao trào mua'
         elif c_['thoat_ut'] and x['ut_sau_tang'][t]: ly = 'upthrust sau tăng'
+        elif c_['thoat_sos'] == 'A' and c < P['sos_l']: ly = 'dưới đáy nến SOS'   # chỉ sổ bóng (05/12/2026); mặc định tắt
         elif P['max_c'] >= e0 + R0 and c_['trail'] == 'day3' and c < x['low3'][t]: ly = 'trailing đáy 3 phiên'
         elif P['max_c'] >= e0 + R0 and c_['trail'] == 'ma20' and c < x['ma20'][t]: ly = 'trailing MA20'
         if ly is None and c_['time_stop']:

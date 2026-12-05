@@ -44,3 +44,10 @@ Kế hoạch: project claude.ai `phan-tich/2026-12-03-ke-hoach-kiem-thu-tien-6-s
 - Sau mùa BCTC (quý 4: cuối 01–03/2027; quý 1: 04–05/2027): cập nhật BCTC 30 mã VN30 từ VNDirect (finfo) qua Chrome, thêm file vào `du_lieu_goc/` và sửa đường dẫn trong `chay_hang_ngay.py`.
 - Kỳ rà soát VN30 (01/2027): thêm dòng rổ mới vào `kho/vn30_thanh_phan_tung_ky.csv`.
 - Không sửa luật các sổ giữa kỳ.
+
+## SỔ BÓNG (từ 05/12/2026, chị Ngọc đồng ý)
+
+- Là R+TG+KN cộng một luật thoát: đóng cửa dưới đáy nến SOS (`thoat_sos='A'` trong `he_thong.py`, mặc định tắt). Chỉ để theo dõi song song; không phải sổ thứ 7 trong NAV, không ghi Sheet, không thay luật 6 sổ.
+- `chay_hang_ngay.py` tự chạy và ghi `ket_qua/bong_nav.csv`, `ket_qua/bong_lenh.csv`, khóa `bong` trong `tom_tat.json` (`nav_bong`, `nav_goc`, `lenh_bong`, `lenh_goc`, `lenh_khac_nhau`). Lỗi ở phần này không làm hỏng phần còn lại (có `loi` trong `bong`).
+- Tin nhắn hằng ngày: chỉ thêm một dòng khi `lenh_khac_nhau` > 0 (có lệnh bóng thoát khác R+TG+KN). Còn lại không nhắc.
+- Đánh giá sau 03/06/2027 (đặt trước): so lãi trung bình mỗi lệnh và NAV của bóng với R+TG+KN. Dưới 25 lệnh thì kết luận "chưa đủ mẫu". Căn cứ: `phan-tich/2026-12-05-kiem-vpoc-va-day-nen-sos.md`.
