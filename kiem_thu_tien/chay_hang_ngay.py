@@ -54,7 +54,7 @@ GOC = {m: g.set_index('ngay').dong_goc.sort_index() for m, g in gg.groupby('ma')
 CB = f6.co_ban(f6.doc_vndirect(os.path.join(DIR, '..', 'du_lieu_goc', 'vndirect_bctc_gia_77ma_2026-12-03.csv.gz')))
 nd = pd.Series(D, index=D); me = list(nd.groupby(D.to_period('M')).max())
 QD = [d for d in D if d >= BD][:1] + [d for d in me if d > BD and d < t_cuoi]   # ngày ra quyết định: ngày đầu + cuối tháng
-if len(D) and D[-1] in me and D[-1] > BD: QD.append(D[-1])   # phiên cuối tháng là hôm nay
+if len(D) and D[-1] in me and D[-1] > BD and (D[-1] + pd.offsets.BDay(1)).month != D[-1].month: QD.append(D[-1])   # phiên cuối tháng là hôm nay (sửa 08/12: chỉ khi ngày làm việc kế tiếp sang tháng mới)
 QD = sorted(set(QD))
 def cuoi(t): nh = B['NH'][D.get_loc(t)] or {}; return {n for n, g in nh.items() if g == 'cuối'}
 def xoay(t):
