@@ -21,3 +21,22 @@ Mẫu cột theo huong-dan-so-nhan-dinh-chuyen-gia.md (mục A, bước 4). Kế
 | Bảng trên | Vietcap | Giảm tiếp, kháng cự 1.660-1.665 | 1.643,33 (18/12) < 1.648,63, chưa vượt 1.665 | Chờ đến 24/12, đang nghiêng đúng |
 
 Báo cáo: phan-tich/2026-12-19-ra-soat-song-nganh-sau-bien-dong.md (thư mục kênh).
+
+## Chấm lại 23/12/2026 (rà giữa tuần sau đợt giảm, dữ liệu đến 23/12)
+
+VN-Index 1.657,60 (16/12) xuống 1.605,59 (23/12), -3,14% (em tính), chạm ngưỡng ±3%/5 phiên.
+
+| Nguồn dòng | Người | Luận điểm | Số kiểm được | Kết quả |
+|---|---|---|---|---|
+| Sổ chính | TS. Nguyễn Chí Hiếu | Có nguy cơ chính phủ Mỹ đóng cửa ngay sau kỳ họp Fed | Không đóng cửa: Thượng viện thông qua tạm chi tối 11/12 giờ Mỹ, vài giờ trước hạn, tài trợ đến 19/03/2027, Tổng thống ký hôm sau (Daily Record 14/12; NPR 11/12) | Một phần (nguy cơ có thật, không xảy ra) |
+| Phần 2/4/5 | Thái Phạm | Hạn chót 11/12, dự luật tạm thời chưa thông qua | Như trên: không đóng cửa | Đóng dòng (dữ kiện Đúng; không đóng cửa) |
+| Bảng trên | Yuanta | Vùng 1.630-1.645 | Đóng dưới 1.630 từ 21/12 (1.618,66); 1.605,59 (23/12) | Chờ đến 24/12, đang nghiêng thủng vùng |
+| Bảng trên | Vietcap | Giảm tiếp, kháng cự 1.660-1.665 | 1.605,59 < 1.648,63, chưa đóng trên 1.665 | Chờ đến 24/12, đang nghiêng đúng |
+| Bảng trên | SHS | Hỗ trợ 1.580-1.600, kháng cự 1.630 | 1.605,59, trong dải | Chờ đến 29/12 |
+| Bảng trên | TPS | Dưới 1.603 thì về 1.586 | 1.605,59, chưa dưới 1.603 | Chờ đến 29/12, chưa kích hoạt nhánh |
+| Bảng trên | Kafi | Dao động 1.600-1.640 | 1.605,59, sát cận dưới | Chờ đến 29/12 |
+| Phần 2/4/5 | Thái Phạm | VN-Index 31/12 > 1.657,8 | Thấp hơn 52,21 điểm, cần +3,25% trong 6 phiên (em tính) | Vẫn Chờ, nghiêng sai |
+| Sổ chính | MBS | Tháng 12 hồi kỹ thuật | 30/11: 1.652,64; 23/12: -2,85% (em tính) | Vẫn Chờ, nghiêng sai |
+| Phần 4/5 | Thái Phạm | Brent 80-90 hết quý 1/2027 | Chốt 83,17 (15/12, Nation Thailand); khoảng 94 trong phiên 22-23/12 (luồng tin Trading Economics, chưa phải giá chốt) | Vẫn Chờ; giá chốt trên 90 thì nghiêng sai |
+
+Báo cáo: phan-tich/2026-12-23-ra-soat-song-nganh-sau-bien-dong.md (thư mục kênh).
