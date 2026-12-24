@@ -6,11 +6,11 @@ Mẫu cột theo huong-dan-so-nhan-dinh-chuyen-gia.md (mục A, bước 4). Kế
 |---|---|---|---|---|---|
 | 18/12/2026 | Yuanta | Vùng 1.630-1.645 quyết định xu hướng ngắn hạn; nên giữ 30% cổ phiếu, 70% tiền | VN-Index 17/12: 1.648,63 | 5 phiên (đến phiên 24/12/2026): VN-Index đóng cửa giữ hay thủng vùng 1.630-1.645; nguồn HOSE | Chưa rõ (thủng vùng, 24/12 đóng 1.571,11; không nêu hướng) |
 | 18/12/2026 | Vietcap | VN-Index có thể giảm tiếp, kháng cự 1.660-1.665 | VN-Index 17/12: 1.648,63 | 5 phiên (đến phiên 24/12/2026): VN-Index thấp hơn 1.648,63 và không đóng cửa trên 1.665; nguồn HOSE | Đúng (24/12 đóng 1.571,11) |
-| 22/12/2026 | SHS (ĐTCK, Vietstock) | Hỗ trợ 1.580-1.600, kháng cự gần 1.630; chỉ tăng tỷ trọng khi vượt xu hướng giảm từ tháng 9/2026 kèm thanh khoản | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): không đóng cửa dưới 1.580 và không đóng cửa trên 1.630; nguồn HOSE | Chờ |
-| 22/12/2026 | TPS (Vietstock) | Đóng cửa dưới 1.603 thì kiểm định lại 1.586; vượt 1.660 kèm thanh khoản trên TB20 thì mục tiêu 1.677-1.689 | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): ghi nhánh nào xảy ra; nguồn HOSE | Chờ |
-| 22/12/2026 | Kafi (Vietstock) | Kịch bản cơ sở dao động 1.600-1.640; 1.640-1.680 nay là kháng cự | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): mọi phiên đóng cửa trong 1.600-1.640; nguồn HOSE | Chờ |
-| 23/12/2026 | OCBS (ĐTCK) | Vùng 1.590-1.600 có thể có lực cầu thăm dò; ngắn hạn hạn chế mở vị thế mới | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng cửa dưới 1.590; nguồn HOSE | Chờ |
-| 23/12/2026 | VPBankS (ĐTCK) | Khả năng thị trường lùi về hỗ trợ thấp hơn quanh 1.580 +/- | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): có phiên đóng cửa trong 1.570-1.590; nguồn HOSE | Chờ |
+| 22/12/2026 | SHS (ĐTCK, Vietstock) | Hỗ trợ 1.580-1.600, kháng cự gần 1.630; chỉ tăng tỷ trọng khi vượt xu hướng giảm từ tháng 9/2026 kèm thanh khoản | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): không đóng cửa dưới 1.580 và không đóng cửa trên 1.630; nguồn HOSE | Sai (24/12 đóng 1.571,11, dưới 1.580) |
+| 22/12/2026 | TPS (Vietstock) | Đóng cửa dưới 1.603 thì kiểm định lại 1.586; vượt 1.660 kèm thanh khoản trên TB20 thì mục tiêu 1.677-1.689 | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): ghi nhánh nào xảy ra; nguồn HOSE | Đúng, nhánh dưới (24/12 đóng 1.571,11, qua 1.586) |
+| 22/12/2026 | Kafi (Vietstock) | Kịch bản cơ sở dao động 1.600-1.640; 1.640-1.680 nay là kháng cự | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): mọi phiên đóng cửa trong 1.600-1.640; nguồn HOSE | Sai (24/12 đóng 1.571,11) |
+| 23/12/2026 | OCBS (ĐTCK) | Vùng 1.590-1.600 có thể có lực cầu thăm dò; ngắn hạn hạn chế mở vị thế mới | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng cửa dưới 1.590; nguồn HOSE | Sai (24/12 đóng 1.571,11) |
+| 23/12/2026 | VPBankS (ĐTCK) | Khả năng thị trường lùi về hỗ trợ thấp hơn quanh 1.580 +/- | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): có phiên đóng cửa trong 1.570-1.590; nguồn HOSE | Đúng (24/12 đóng 1.571,11) |
 
 ## Chấm lại 19/12/2026 (rà thứ Bảy, dữ liệu đến 18/12)
 
@@ -51,3 +51,21 @@ VN-Index 1.571,11 (24/12), -2,15% so 23/12 và -4,70% so 17/12 (em tính; WiData
 |---|---|---|---|---|
 | Bảng trên | Yuanta | Vùng 1.630-1.645 quyết định xu hướng ngắn hạn | Đóng dưới 1.630 từ 21/12; 24/12: 1.571,11, thấp hơn cận dưới 58,89 điểm | Chưa rõ: vùng bị thủng và chỉ số giảm tiếp, nhưng nhận định không nêu hướng; lời khuyên giữ 70% tiền hợp diễn biến |
 | Bảng trên | Vietcap | Giảm tiếp, kháng cự 1.660-1.665 | 1.571,11 < 1.648,63; 18-24/12 không phiên nào đóng trên 1.665 (cao nhất 1.643,33 ngày 18/12) | Đúng |
+
+## Chấm lại 24/12/2026 (rà sau đợt giảm, dữ liệu đến 24/12)
+
+VN-Index 1.571,11 (24/12), -2,15% phiên và -4,70% 5 phiên (em tính), chạm ngưỡng ±2%/phiên và ±3%/5 phiên. Điều kiện của 5 dòng dưới đã quyết trước mốc nên chấm luôn.
+
+| Nguồn dòng | Người | Luận điểm | Số kiểm được | Kết quả |
+|---|---|---|---|---|
+| Bảng trên | SHS | Hỗ trợ 1.580-1.600, kháng cự 1.630 | 24/12 đóng 1.571,11, dưới 1.580 | Sai (phần chỉ tăng tỷ trọng khi vượt xu hướng giảm thì đúng hướng) |
+| Bảng trên | TPS | Dưới 1.603 thì về 1.586 | 24/12 đóng 1.571,11 | Đúng (nhánh dưới) |
+| Bảng trên | Kafi | Dao động 1.600-1.640 | 24/12 đóng 1.571,11 | Sai |
+| Bảng trên | OCBS | 1.590-1.600 có lực cầu | 24/12 đóng 1.571,11 | Sai (phần hạn chế mở vị thế mới thì đúng hướng) |
+| Bảng trên | VPBankS | Lùi về quanh 1.580 | 24/12 đóng 1.571,11, trong 1.570-1.590 | Đúng |
+| Phần 2/4/5 | Thái Phạm | VN-Index 31/12 > 1.657,8 | Cần +5,52% trong 5 phiên (em tính) | Vẫn Chờ, nghiêng sai |
+| Sổ chính | MBS | Tháng 12 hồi kỹ thuật | Từ 30/11 (1.652,64) -4,93% (em tính) | Vẫn Chờ, nghiêng sai |
+| Sổ chính | TS. Nguyễn Chí Hiếu | VN-Index 31/03/2027 > 1.659,55 | Thấp hơn 88,44 điểm | Chờ |
+| Phần 4/5 | Thái Phạm | Brent 80-90 hết quý 1/2027 | Khoảng 94 ngày 22/12 (OilPrice, chưa rõ giá chốt) | Vẫn Chờ, nghiêng sai |
+
+Báo cáo: phan-tich/2026-12-24-ra-soat-song-nganh-sau-bien-dong.md (thư mục kênh).
