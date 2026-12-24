@@ -9,6 +9,8 @@ Mẫu cột theo huong-dan-so-nhan-dinh-chuyen-gia.md (mục A, bước 4). Kế
 | 22/12/2026 | SHS (ĐTCK, Vietstock) | Hỗ trợ 1.580-1.600, kháng cự gần 1.630; chỉ tăng tỷ trọng khi vượt xu hướng giảm từ tháng 9/2026 kèm thanh khoản | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): không đóng cửa dưới 1.580 và không đóng cửa trên 1.630; nguồn HOSE | Chờ |
 | 22/12/2026 | TPS (Vietstock) | Đóng cửa dưới 1.603 thì kiểm định lại 1.586; vượt 1.660 kèm thanh khoản trên TB20 thì mục tiêu 1.677-1.689 | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): ghi nhánh nào xảy ra; nguồn HOSE | Chờ |
 | 22/12/2026 | Kafi (Vietstock) | Kịch bản cơ sở dao động 1.600-1.640; 1.640-1.680 nay là kháng cự | VN-Index 22/12: 1.619,59 | 5 phiên (đến phiên 29/12/2026, mốc em đặt): mọi phiên đóng cửa trong 1.600-1.640; nguồn HOSE | Chờ |
+| 23/12/2026 | OCBS (ĐTCK) | Vùng 1.590-1.600 có thể có lực cầu thăm dò; ngắn hạn hạn chế mở vị thế mới | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng cửa dưới 1.590; nguồn HOSE | Chờ |
+| 23/12/2026 | VPBankS (ĐTCK) | Khả năng thị trường lùi về hỗ trợ thấp hơn quanh 1.580 +/- | VN-Index 23/12: 1.605,59 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): có phiên đóng cửa trong 1.570-1.590; nguồn HOSE | Chờ |
 
 ## Chấm lại 19/12/2026 (rà thứ Bảy, dữ liệu đến 18/12)
 
