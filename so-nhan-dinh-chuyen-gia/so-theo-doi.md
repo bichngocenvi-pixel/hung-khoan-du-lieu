@@ -72,3 +72,19 @@ VN-Index 1.571,11 (24/12), -2,15% phiên và -4,70% 5 phiên (em tính), chạm 
 | Phần 4/5 | Thái Phạm | Brent 80-90 hết quý 1/2027 | Khoảng 94 ngày 22/12 (OilPrice, chưa rõ giá chốt) | Vẫn Chờ, nghiêng sai |
 
 Báo cáo: phan-tich/2026-12-24-ra-soat-song-nganh-sau-bien-dong.md (thư mục kênh).
+
+## Chấm lại 26/12/2026 (rà thứ Bảy, dữ liệu đến 25/12)
+
+VN-Index 1.573,14 (25/12), tuần -4,27% (em tính; WiData, khớp kho). Không dòng nào tới mốc tuần này; ghi tình trạng.
+
+| Nguồn dòng | Người | Luận điểm | Số kiểm được | Kết quả |
+|---|---|---|---|---|
+| Bảng trên | Vietcap (24/12) | Hỗ trợ 1.530-1.550, kháng cự 1.580-1.600 | 25/12: 1.573,14, trong điều kiện | Chờ đến 31/12, đang thỏa |
+| Bảng trên | Kafi (24/12) | Khó vượt 1.600 | 25/12: 1.573,14 | Chờ đến 31/12, đang thỏa |
+| Bảng trên | Agribank (24/12) | Về quanh 1.550 | Chưa có phiên đóng trong 1.540-1.560 | Chờ đến 31/12 |
+| Phần 2/4/5 | Thái Phạm | VN-Index 31/12 > 1.657,8 | Cần +5,38% trong 4 phiên (em tính) | Vẫn Chờ, nghiêng sai |
+| Sổ chính | MBS | Tháng 12 hồi kỹ thuật | Từ 30/11 (1.652,64) -4,81% (em tính) | Vẫn Chờ, nghiêng sai |
+| Sổ chính | TS. Nguyễn Chí Hiếu | VN-Index 31/03/2027 > 1.659,55 | Thấp hơn 86,41 điểm | Chờ |
+| Phần 4/5 | Thái Phạm | Brent 80-90 hết quý 1/2027 | Chưa lấy được giá chốt tuần này | Chờ |
+
+Báo cáo: phan-tich/2026-12-26-ra-soat-song-nganh-sau-bien-dong.md (thư mục kênh).
