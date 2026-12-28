@@ -14,6 +14,10 @@ Mẫu cột theo huong-dan-so-nhan-dinh-chuyen-gia.md (mục A, bước 4). Kế
 | 24/12/2026 | Vietcap (Người Quan Sát) | Hỗ trợ kế tiếp 1.530-1.550, kháng cự gần 1.580-1.600 | VN-Index 24/12: 1.571,11 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng cửa trên 1.600 và không đóng cửa dưới 1.530; nguồn HOSE | Chờ |
 | 24/12/2026 | Kafi (Người Quan Sát) | Rung lắc biên hẹp, khó vượt kháng cự 1.600 | VN-Index 24/12: 1.571,11 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng cửa trên 1.600; nguồn HOSE | Chờ |
 | 24/12/2026 | Agribank (Người Quan Sát) | Có thể điều chỉnh về quanh 1.550 | VN-Index 24/12: 1.571,11 | 5 phiên (đến phiên 31/12/2026, mốc em đặt): có phiên đóng cửa trong 1.540-1.560; nguồn HOSE | Chờ |
+| 27/12/2026 | TPS (Báo Đầu tư) | 4 phiên cuối năm dao động 1.556-1.600; đóng trên 1.600, thanh khoản trên 8.700 tỷ thì lên 1.623-1.635; đóng dưới 1.556 thì về 1.519-1.530 | VN-Index 25/12: 1.573,14 | 4 phiên (đến phiên 31/12/2026): ghi nhánh nào xảy ra, mọi phiên đóng trong 1.556-1.600 là Đúng kịch bản cơ sở; nguồn HOSE | Chờ |
+| 27/12/2026 | VCBS (Báo Đầu tư) | Xác suất cao tiếp tục hồi phục, kháng cự ngắn hạn quanh 1.600; giải ngân thăm dò ngân hàng, thép, bán lẻ | VN-Index 25/12: 1.573,14 | 4 phiên (đến phiên 31/12/2026, mốc em đặt): VN-Index 31/12 cao hơn 1.573,14; nguồn HOSE | Chờ |
+| 27/12/2026 | AseanSC (Báo Đầu tư) | Hồi kỹ thuật xen rung lắc; hỗ trợ 1.550-1.570, kháng cự 1.600-1.620 | VN-Index 25/12: 1.573,14 | 4 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng dưới 1.550 hay trên 1.620; nguồn HOSE | Chờ |
+| 27/12/2026 | SHS (CafeF, Báo Đầu tư) | Quá bán ngắn hạn, có thể hồi; kỳ vọng VN-Index về 1.700-1.730 đầu năm 2027 | VN-Index 25/12: 1.573,14 | Hết tháng 01/2027 (mốc em đặt): có phiên đóng cửa từ 1.700 trở lên; nguồn HOSE | Chờ |
 
 ## Chấm lại 19/12/2026 (rà thứ Bảy, dữ liệu đến 18/12)
 
