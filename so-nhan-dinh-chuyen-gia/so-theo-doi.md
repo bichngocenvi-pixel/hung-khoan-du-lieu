@@ -18,8 +18,12 @@ Mẫu cột theo huong-dan-so-nhan-dinh-chuyen-gia.md (mục A, bước 4). Kế
 | 27/12/2026 | VCBS (Báo Đầu tư) | Xác suất cao tiếp tục hồi phục, kháng cự ngắn hạn quanh 1.600; giải ngân thăm dò ngân hàng, thép, bán lẻ | VN-Index 25/12: 1.573,14 | 4 phiên (đến phiên 31/12/2026, mốc em đặt): VN-Index 31/12 cao hơn 1.573,14; nguồn HOSE | Chờ |
 | 27/12/2026 | AseanSC (Báo Đầu tư) | Hồi kỹ thuật xen rung lắc; hỗ trợ 1.550-1.570, kháng cự 1.600-1.620 | VN-Index 25/12: 1.573,14 | 4 phiên (đến phiên 31/12/2026, mốc em đặt): không phiên nào đóng dưới 1.550 hay trên 1.620; nguồn HOSE | Chờ |
 | 27/12/2026 | SHS (CafeF, Báo Đầu tư) | Quá bán ngắn hạn, có thể hồi; kỳ vọng VN-Index về 1.700-1.730 đầu năm 2027 | VN-Index 25/12: 1.573,14 | Hết tháng 01/2027 (mốc em đặt): có phiên đóng cửa từ 1.700 trở lên; nguồn HOSE | Chờ |
-| 28/12/2026 | ACBS (ĐTCK) | Phiên tới dao động 1.530-1.600; kháng cự 1.580-1.600, hỗ trợ gần 1.530, xa 1.500; không bắt đáy | VN-Index 28/12: 1.556,94 | 1 phiên (phiên 29/12/2026): đóng cửa trong 1.530-1.600; nguồn HOSE | Chờ |
+| 28/12/2026 | ACBS (ĐTCK) | Phiên tới dao động 1.530-1.600; kháng cự 1.580-1.600, hỗ trợ gần 1.530, xa 1.500; không bắt đáy | VN-Index 28/12: 1.556,94 | 1 phiên (phiên 29/12/2026): đóng cửa trong 1.530-1.600; nguồn HOSE | Đúng (29/12 đóng 1.571,66) |
 | 28/12/2026 | OCBS (ĐTCK) | Áp lực bán còn, chỉ số nhiều khả năng giảm về vùng thấp hơn; hồi do quá bán khó bền | VN-Index 28/12: 1.556,94 | 3 phiên (đến phiên 31/12/2026, mốc em đặt): VN-Index 31/12 thấp hơn 1.556,94; nguồn HOSE | Chờ |
+| 29/12/2026 | Yuanta (VnEconomy, SK&ĐS) | Xu hướng giảm ngắn hạn (dưới 1 tháng) vẫn chiếm ưu thế; 20% cổ phiếu, 80% tiền | VN-Index 29/12: 1.571,66 | 5 phiên (đến phiên 06/01/2027, mốc em đặt): VN-Index 06/01 thấp hơn 1.571,66; nguồn HOSE | Chờ |
+| 29/12/2026 | BVSC (VnEconomy) | Hỗ trợ 1.545, thử thách Tenkan quanh 1.600 | VN-Index 29/12: 1.571,66 | 5 phiên (đến phiên 06/01/2027, mốc em đặt): có phiên giá cao nhất từ 1.595 trở lên và không đóng dưới 1.545; nguồn HOSE | Chờ |
+| 29/12/2026 | Vietcap (VnEconomy) | Hỗ trợ 1.540 (±10), mục tiêu hồi 1.580-1.590 | VN-Index 29/12: 1.571,66 | 5 phiên (đến phiên 06/01/2027, mốc em đặt): có phiên đóng cửa trong 1.580-1.590 và không đóng dưới 1.530; nguồn HOSE | Chờ |
+| 29/12/2026 | SSI (VnEconomy) | Đáy quanh 1.550; xu hướng ngắn hạn cải thiện nếu vượt và trụ trên 1.630 | VN-Index 29/12: 1.571,66 | 5 phiên (đến phiên 06/01/2027, mốc em đặt): không đóng dưới 1.550; ghi có phiên đóng trên 1.630 hay không; nguồn HOSE | Chờ |
 
 ## Chấm lại 19/12/2026 (rà thứ Bảy, dữ liệu đến 18/12)
 
