@@ -138,3 +138,20 @@ VN-Index 31/12: 1.579,95 (+0,35%), khớp CafeF; đóng cửa 25-31/12: 1.573,14
 | Bảng trên | SHS (27/12) | Về 1.700-1.730 đầu 2027 | Hạn hết 01/2027 | Chờ |
 | Bảng trên | Yuanta, BVSC, Vietcap, SSI (29/12) | Mốc 06/01/2027 | 31/12: 1.579,95 | Chờ |
 
+
+## Chấm lại 02/01/2027 (rà thứ Bảy, dữ liệu đến 31/12/2026)
+
+Tuần 28-31/12 (4 phiên) không chạm ngưỡng: VN-Index 1.579,95, tuần +0,43%, 5 phiên +0,56%, cách đỉnh 20 phiên -5,5% (em tính; WiData, khớp kho). Brent chốt 87,03 (30/12, Reuters qua Euronext), khoảng -4,2% so 24/12 (em tính).
+
+| Nguồn dòng | Người | Luận điểm | Số kiểm được | Kết quả |
+|---|---|---|---|---|
+| Bảng trên | Yuanta (29/12) | 06/01 thấp hơn 1.571,66 | 31/12: 1.579,95 | Chờ đến 06/01, nghiêng sai |
+| Bảng trên | BVSC (29/12) | Cao nhất từ 1.595, không đóng dưới 1.545 | Cao nhất 1.585 (31/12) | Chờ đến 06/01, chưa thỏa vế 1.595 |
+| Bảng trên | Vietcap (29/12) | Đóng trong 1.580-1.590, không dưới 1.530 | 31/12: 1.579,95, thiếu 0,05 điểm | Chờ đến 06/01, sát thỏa |
+| Bảng trên | SSI (29/12) | Không đóng dưới 1.550 | Thấp nhất đóng cửa 1.571,66 | Chờ đến 06/01, đang thỏa |
+| Bảng trên | SHS (27/12) | Về 1.700-1.730 đầu 2027 | Cần +7,6% (em tính) | Chờ đến hết 01/2027 |
+| Sổ chính | TS. Nguyễn Chí Hiếu | VN-Index 31/03/2027 > 1.659,55 | Thấp hơn 79,60 điểm (em tính) | Chờ |
+| Phần 4/5 | Thái Phạm | Brent 80-90 hết quý 1/2027 | Chốt 87,03 (30/12) | Chờ, đang thỏa |
+| Phần 3 | Chị Giang | BoJ lên 1,75% trước 30/06/2027 | Không có họp BoJ trong tuần | Chờ |
+
+Báo cáo: phan-tich/2027-01-02-ra-soat-so-chuyen-gia-tuan.md (thư mục kênh).
